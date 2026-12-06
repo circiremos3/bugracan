@@ -1,31 +1,18 @@
+"use client";
+
 import React from "react";
 import { Calculator, MessageSquare, PackageCheck, ShieldCheck } from "lucide-react";
+import { useLanguage } from "@/lib/i18n";
 
-const STEPS = [
-  {
-    number: "01",
-    title: "1. İletişime Geçin",
-    description:
-      "Telefonla arayın veya WhatsApp'tan gönderi bilgilerinizi iletin.",
-    icon: MessageSquare,
-  },
-  {
-    number: "02",
-    title: "2. Anında Fiyat & Rota Alın",
-    description:
-      "Yurt dışı gönderiniz için en hızlı ve ekonomik çözümü hemen sunalım.",
-    icon: Calculator,
-  },
-  {
-    number: "03",
-    title: "3. Güvenle Teslim Edelim",
-    description:
-      "Gönderinizi teslim alıp alıcısına sorunsuz ulaştıralım.",
-    icon: PackageCheck,
-  },
-];
+const STEP_META = [
+  { number: "01", icon: MessageSquare },
+  { number: "02", icon: Calculator },
+  { number: "03", icon: PackageCheck },
+] as const;
 
 export function HowItWorksSection() {
+  const { t } = useLanguage();
+
   return (
     <section
       id="nasil-calisir"
@@ -35,14 +22,13 @@ export function HowItWorksSection() {
         {/* Section Header */}
         <div className="max-w-2xl">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#D9383A] sm:text-sm">
-            Nasıl Çalışır?
+            {t.howItWorks.eyebrow}
           </p>
           <h2 className="mt-2.5 text-2xl font-extrabold tracking-tight text-[#1B2A6B] sm:text-3xl lg:text-4xl">
-            3 Adımda Gönderim
+            {t.howItWorks.heading}
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-600">
-            Karmaşık prosedürlerle vakit kaybetmeyin. Bize ulaşın, gerisini 20
-            yıllık saha tecrübemizle biz halledelim.
+            {t.howItWorks.subtitle}
           </p>
         </div>
 
@@ -54,11 +40,11 @@ export function HowItWorksSection() {
             className="pointer-events-none absolute left-12 right-12 top-11 hidden h-px bg-slate-300/80 md:block"
           />
 
-          {STEPS.map((step) => {
-            const Icon = step.icon;
+          {t.howItWorks.steps.map((step, index) => {
+            const { number, icon: Icon } = STEP_META[index];
             return (
               <div
-                key={step.number}
+                key={number}
                 className="relative flex flex-col rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm sm:p-7"
               >
                 <div className="flex items-center justify-between">
@@ -66,7 +52,7 @@ export function HowItWorksSection() {
                     <Icon className="h-6 w-6" aria-hidden="true" />
                   </div>
                   <span className="tabular-nums text-3xl font-extrabold tracking-tight text-slate-200">
-                    {step.number}
+                    {number}
                   </span>
                 </div>
 
@@ -89,17 +75,16 @@ export function HowItWorksSection() {
             </div>
             <p className="text-sm leading-relaxed text-slate-700 sm:text-[15px]">
               <strong className="font-bold text-[#1B2A6B]">
-                20 yıldır bu işi yapıyoruz:
+                {t.howItWorks.assuranceStrong}
               </strong>{" "}
-              Yurt dışı taşımacılıkta söz verdiğimiz sürede, muhatabınız hep
-              karşınızda.
+              {t.howItWorks.assuranceBody}
             </p>
           </div>
           <a
             href="#iletisim"
             className="shrink-0 text-sm font-bold text-[#D9383A] transition-colors hover:text-[#1B2A6B]"
           >
-            Hemen teklif al →
+            {t.howItWorks.assuranceCta}
           </a>
         </div>
       </div>
