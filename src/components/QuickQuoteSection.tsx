@@ -82,7 +82,7 @@ export function QuickQuoteSection() {
         </div>
 
         {/* 2-Column Layout: Form + Direct Contact Card */}
-        <div className="mt-10 grid grid-cols-1 gap-8 lg:mt-12 lg:grid-cols-12 lg:items-stretch">
+        <div className="mt-10 grid grid-cols-1 gap-8 lg:mt-12 lg:grid-cols-12 lg:items-start">
           {/* Left: WhatsApp Quick Price Form */}
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
             <div className="flex items-center gap-3 border-b border-slate-100 pb-5">
