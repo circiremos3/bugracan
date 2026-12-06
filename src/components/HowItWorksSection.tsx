@@ -4,6 +4,7 @@ import React from "react";
 import { Calculator, MessageSquare, PackageCheck, ShieldCheck } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
 import { ACTIVE_MEDIA } from "@/lib/media";
+import { PixelCargoPlaneBar } from "@/components/PixelCargoPlaneBar";
 
 const STEP_META = [
   { number: "01", icon: MessageSquare },
@@ -32,6 +33,9 @@ export function HowItWorksSection() {
             {t.howItWorks.subtitle}
           </p>
         </div>
+
+        {/* Mini Pixel-Art Air Cargo Flight Strip */}
+        <PixelCargoPlaneBar />
 
         {/* 3 Step Cards */}
         <div className="relative mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 lg:mt-12">

@@ -35,3 +35,73 @@
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
+
+/* Mini pixel-art cargo plane keyframes */
+@keyframes pixel-plane-flight {
+  0% {
+    left: -96px;
+  }
+  100% {
+    left: calc(100% + 24px);
+  }
+}
+
+@keyframes pixel-plane-bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes pixel-cloud-drift {
+  0% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(-14px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes pixel-trail-blink {
+  0%,
+  100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.animate-pixel-flight {
+  animation: pixel-plane-flight 8.5s linear infinite;
+}
+
+.animate-pixel-bob {
+  animation: pixel-plane-bob 1.2s steps(2, end) infinite;
+}
+
+.animate-pixel-cloud {
+  animation: pixel-cloud-drift 6s steps(6, end) infinite;
+}
+
+.animate-pixel-trail {
+  animation: pixel-trail-blink 0.6s steps(2, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pixel-flight {
+    animation: none;
+    left: 46%;
+  }
+  .animate-pixel-bob,
+  .animate-pixel-cloud,
+  .animate-pixel-trail {
+    animation: none;
+  }
+}

@@ -5,7 +5,7 @@ export type MediaTheme = "custom" | "logistics";
  * aşağıdaki değeri "logistics" yapmanız yeterlidir.
  * Tüm orijinal lojistik görselleri `public/images/` altında eksiksiz korunur.
  */
-export const ACTIVE_MEDIA_THEME: MediaTheme = "custom";
+export const ACTIVE_MEDIA_THEME: MediaTheme = "logistics";
 
 export interface MediaSet {
   heroMode: "split-portrait" | "full-bleed";
