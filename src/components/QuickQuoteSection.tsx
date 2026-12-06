@@ -13,6 +13,7 @@ import {
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { CONTACT, buildWhatsAppUrl } from "@/lib/contact";
 import { ShipmentTypeKey, useLanguage } from "@/lib/i18n";
+import { ACTIVE_MEDIA } from "@/lib/media";
 
 const SHIPMENT_TYPE_KEYS: readonly ShipmentTypeKey[] = [
   "parcel",
@@ -280,12 +281,26 @@ export function QuickQuoteSection() {
             />
 
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FF787A]">
-                {c.directEyebrow}
-              </p>
-              <h3 className="mt-2.5 text-2xl font-extrabold tracking-tight text-white">
-                {c.directHeading}
-              </h3>
+              <div className="flex items-start justify-between gap-4">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FF787A]">
+                    {c.directEyebrow}
+                  </p>
+                  <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-white">
+                    {c.directHeading}
+                  </h3>
+                </div>
+                {ACTIVE_MEDIA.contactPhoto && (
+                  <div className="h-20 w-20 shrink-0 overflow-hidden rounded-xl border-2 border-white/25 bg-white/10 shadow-md sm:h-24 sm:w-24">
+                    <img
+                      src={ACTIVE_MEDIA.contactPhoto}
+                      alt="Zero Kargo"
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top"
+                    />
+                  </div>
+                )}
+              </div>
               <p className="mt-3 text-[15px] leading-relaxed text-slate-200">
                 {c.directSubtitle}
               </p>

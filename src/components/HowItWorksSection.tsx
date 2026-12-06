@@ -3,6 +3,7 @@
 import React from "react";
 import { Calculator, MessageSquare, PackageCheck, ShieldCheck } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
+import { ACTIVE_MEDIA } from "@/lib/media";
 
 const STEP_META = [
   { number: "01", icon: MessageSquare },
@@ -67,12 +68,23 @@ export function HowItWorksSection() {
           })}
         </div>
 
-        {/* Grounded 20-Year Experience Assurance Strip */}
+        {/* Grounded Experience Assurance Strip */}
         <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#1B2A6B]/12 bg-white px-6 py-5 sm:flex-row sm:items-center">
-          <div className="flex items-start gap-3.5 sm:items-center">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D9383A]/10 text-[#D9383A]">
-              <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-            </div>
+          <div className="flex items-center gap-4">
+            {ACTIVE_MEDIA.howItWorksPhoto ? (
+              <div className="w-[96px] shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-xs sm:w-[116px]">
+                <img
+                  src={ACTIVE_MEDIA.howItWorksPhoto}
+                  alt="Zero Kargo"
+                  loading="lazy"
+                  className="block h-auto w-full object-contain"
+                />
+              </div>
+            ) : (
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D9383A]/10 text-[#D9383A]">
+                <ShieldCheck className="h-5 w-5" aria-hidden="true" />
+              </div>
+            )}
             <p className="text-sm leading-relaxed text-slate-700 sm:text-[15px]">
               <strong className="font-bold text-[#1B2A6B]">
                 {t.howItWorks.assuranceStrong}

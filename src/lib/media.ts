@@ -13,6 +13,8 @@ export interface MediaSet {
   serviceAspectClass: string;
   serviceImagePositionClass: string;
   serviceImages: readonly [string, string, string];
+  howItWorksPhoto?: string;
+  contactPhoto?: string;
 }
 
 export const MEDIA_SETS: Record<MediaTheme, MediaSet> = {
@@ -28,7 +30,7 @@ export const MEDIA_SETS: Record<MediaTheme, MediaSet> = {
       "/images/service-parcels.jpg",
     ],
   },
-  // Yüklenen kurumsal ofis & portre fotoğrafları (3:4 doğal oran korunarak, kırpılma/bozulma olmadan)
+  // Yüklenen kurumsal ofis & portre fotoğrafları (doğal oranları korunarak, kırpılma/bozulma olmadan)
   custom: {
     heroMode: "split-portrait",
     heroImage: "/images/custom/hero-portrait.jpg",
@@ -39,6 +41,8 @@ export const MEDIA_SETS: Record<MediaTheme, MediaSet> = {
       "/images/custom/office-2.jpg",
       "/images/custom/office-3.jpg",
     ],
+    howItWorksPhoto: "/images/custom/extra-1.png",
+    contactPhoto: "/images/custom/extra-2.png",
   },
 };
 
