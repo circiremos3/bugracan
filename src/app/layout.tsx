@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://zerokargo.com"),
   title: "Zero Kargo Transport Logistics | Yurt Dışı Kargo ve Uluslararası Taşımacılık",
   description:
-    "20 yıllık tecrübe ile Avrupa başta olmak üzere dünyanın her noktasına kara, hava ve deniz yoluyla hızlı ve güvenli yurt dışı kargo. Hemen arayın veya WhatsApp'tan fiyat alın: +90 537 422 26 26.",
+    "1999'dan beri Avrupa başta olmak üzere dünyanın her noktasına kara, hava ve deniz yoluyla hızlı ve güvenli yurt dışı kargo. Hemen arayın veya WhatsApp'tan fiyat alın: +90 537 422 26 26.",
   keywords: [
     "Zero Kargo",
     "Zero Kargo Transport Logistics",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Zero Kargo Transport Logistics | Yurt Dışı Kargo & Taşımacılık",
     description:
-      "20 yıldır dünyanın dört bir yanına kara, hava ve deniz yoluyla güvenli uluslararası taşımacılık. Tel & WhatsApp: +90 537 422 26 26",
+      "1999'dan beri dünyanın dört bir yanına kara, hava ve deniz yoluyla güvenli uluslararası taşımacılık. Tel & WhatsApp: +90 537 422 26 26",
     locale: "tr_TR",
     type: "website",
     images: ["/images/hero-logistics.jpg"],
@@ -61,8 +61,9 @@ const businessSchema = {
       addressCountry: "TR",
     },
   ],
+  foundingDate: "1999",
   description:
-    "20 yıllık tecrübe ile dünyanın her noktasına kara, hava ve deniz yoluyla yurt dışı kargo ve uluslararası taşımacılık.",
+    "1999'dan beri dünyanın her noktasına kara, hava ve deniz yoluyla yurt dışı kargo ve uluslararası taşımacılık.",
   areaServed: "Worldwide",
 };
 

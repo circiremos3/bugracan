@@ -135,11 +135,11 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       languageLabel: "Dil seçimi",
     },
     hero: {
-      badgePrimary: "20 Yıllık Sektör Tecrübesi",
-      badgeSecondary: "20 Yıldır Güvenle Taşıyoruz",
+      badgePrimary: "1999'dan Beri Güvenle",
+      badgeSecondary: "Uluslararası Lojistik Tecrübesi",
       headline: "Yurt Dışına, Her Yere, Her Şekilde Kargo.",
       subtitle:
-        "Avrupa başta olmak üzere dünyanın dört bir yanına kara, hava ve deniz yoluyla hızlı, güvenli ve zahmetsiz uluslararası taşımacılık. Tek koliden ticari yüklere kadar 20 yıldır yanınızdayız.",
+        "Avrupa başta olmak üzere dünyanın dört bir yanına kara, hava ve deniz yoluyla hızlı, güvenli ve zahmetsiz uluslararası taşımacılık. Tek koliden ticari yüklere kadar 1999'dan beri yanınızdayız.",
       whatsappCta: "WhatsApp'tan Hemen Fiyat Al",
       callCtaPrefix: "Hemen Ara:",
       trustBadges: [
@@ -154,7 +154,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       eyebrow: "Hizmetlerimiz",
       heading: "Uluslararası Her Rota İçin Net Çözüm",
       subtitle:
-        "20 yıldır yurt dışı taşımacılık yapıyoruz. Tek bir evraktan ticari yüklere kadar her gönderiyi dünyaya güvenle ulaştırıyoruz.",
+        "1999'dan beri yurt dışı taşımacılık yapıyoruz. Tek bir evraktan ticari yüklere kadar her gönderiyi dünyaya güvenle ulaştırıyoruz.",
       askPrice: "WhatsApp'tan fiyat sor",
       items: [
         {
@@ -192,7 +192,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       eyebrow: "Nasıl Çalışır?",
       heading: "3 Adımda Gönderim",
       subtitle:
-        "Karmaşık prosedürlerle vakit kaybetmeyin. Bize ulaşın, gerisini 20 yıllık saha tecrübemizle biz halledelim.",
+        "Karmaşık prosedürlerle vakit kaybetmeyin. Bize ulaşın, gerisini 1999'dan beri süren saha tecrübemizle biz halledelim.",
       steps: [
         {
           title: "1. İletişime Geçin",
@@ -210,7 +210,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
             "Gönderinizi teslim alıp alıcısına sorunsuz ulaştıralım.",
         },
       ],
-      assuranceStrong: "20 yıldır bu işi yapıyoruz:",
+      assuranceStrong: "1999'dan beri bu işi yapıyoruz:",
       assuranceBody:
         "Yurt dışı taşımacılıkta söz verdiğimiz sürede, muhatabınız hep karşınızda.",
       assuranceCta: "Hemen teklif al →",
@@ -257,20 +257,20 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       directEyebrow: "Doğrudan İletişim",
       directHeading: "Hemen Arayın, Fiyatı Anında Öğrenin",
       directSubtitle:
-        "20 yıldır bu işi yapıyoruz. Yurt dışı tüm gönderilerinizde doğrudan bize ulaşın, en uygun rota ve teslimat bilgisini hemen paylaşalım.",
+        "1999'dan beri bu işi yapıyoruz. Yurt dışı tüm gönderilerinizde doğrudan bize ulaşın, en uygun rota ve teslimat bilgisini hemen paylaşalım.",
       phoneLabel: "Telefon & WhatsApp Hattı",
       callNowPrefix: "Hemen Ara:",
       whatsappWrite: "WhatsApp'tan Hemen Yaz",
       addressesLabel: "Adreslerimiz",
       viewOnMap: "Haritada Görüntüle",
       trustList: [
-        "20 yıllık uluslararası taşımacılık tecrübesi",
+        "1999'dan beri uluslararası taşımacılık tecrübesi",
         "Avrupa başta olmak üzere dünya geneline gönderim",
         "Tek koliden ticari yüklere hızlı fiyat dönüşü",
       ],
     },
     footer: {
-      tagline: "20 yıldır dünya geneline güvenilir uluslararası taşımacılık.",
+      tagline: "1999'dan beri dünya geneline güvenilir uluslararası taşımacılık.",
       whatsappLine: "WhatsApp Hattı",
       bottomTagline: "Uluslararası Kara, Hava ve Deniz Taşımacılığı",
     },
@@ -298,11 +298,11 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       languageLabel: "Language selector",
     },
     hero: {
-      badgePrimary: "20 Years of Industry Experience",
-      badgeSecondary: "Trusted Shipping Since Day One",
+      badgePrimary: "Trusted Since 1999",
+      badgeSecondary: "International Logistics Expertise",
       headline: "International Shipping, Anywhere, Any Way.",
       subtitle:
-        "Fast, reliable, and hassle-free international shipping by road, air, and sea to Europe and worldwide. From a single parcel to commercial freight, we have been delivering for 20 years.",
+        "Fast, reliable, and hassle-free international shipping by road, air, and sea to Europe and worldwide. From a single parcel to commercial freight, we have been delivering since 1999.",
       whatsappCta: "Get Instant Quote on WhatsApp",
       callCtaPrefix: "Call Now:",
       trustBadges: [
@@ -316,7 +316,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       eyebrow: "Our Services",
       heading: "Clear Solutions for Every International Route",
       subtitle:
-        "With 20 years in international logistics, we deliver everything from single documents to commercial freight safely worldwide.",
+        "Operating in international logistics since 1999, we deliver everything from single documents to commercial freight safely worldwide.",
       askPrice: "Ask price on WhatsApp",
       items: [
         {
@@ -352,7 +352,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       eyebrow: "How It Works",
       heading: "Ship in 3 Simple Steps",
       subtitle:
-        "Skip complicated paperwork. Reach out directly and let our 20 years of field experience handle the rest.",
+        "Skip complicated paperwork. Reach out directly and let our field experience since 1999 handle the rest.",
       steps: [
         {
           title: "1. Get in Touch",
@@ -370,7 +370,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
             "We pick up your shipment and deliver it smoothly to the recipient.",
         },
       ],
-      assuranceStrong: "20 years in the business:",
+      assuranceStrong: "In the business since 1999:",
       assuranceBody:
         "On-time international delivery with a real contact person at every step.",
       assuranceCta: "Get a quote now →",
@@ -417,20 +417,20 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       directEyebrow: "Direct Contact",
       directHeading: "Call Now for an Instant Quote",
       directSubtitle:
-        "We have been doing this for 20 years. Contact us directly for any international shipment and get the best route and transit time immediately.",
+        "We have been doing this since 1999. Contact us directly for any international shipment and get the best route and transit time immediately.",
       phoneLabel: "Phone & WhatsApp Line",
       callNowPrefix: "Call Now:",
       whatsappWrite: "Message on WhatsApp",
       addressesLabel: "Our Offices",
       viewOnMap: "View on Map",
       trustList: [
-        "20 years of international shipping experience",
+        "International shipping experience since 1999",
         "Shipping to Europe and worldwide destinations",
         "Fast quotes from single parcels to commercial freight",
       ],
     },
     footer: {
-      tagline: "20 years of reliable international shipping worldwide.",
+      tagline: "Reliable international shipping worldwide since 1999.",
       whatsappLine: "WhatsApp Line",
       bottomTagline: "International Road, Air & Sea Logistics",
     },
@@ -458,11 +458,11 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       languageLabel: "Выбор языка",
     },
     hero: {
-      badgePrimary: "20 лет опыта в логистике",
-      badgeSecondary: "Надёжная доставка уже 20 лет",
+      badgePrimary: "В логистике с 1999 года",
+      badgeSecondary: "Надёжная доставка по миру",
       headline: "Международная доставка — куда угодно и любым способом.",
       subtitle:
-        "Быстрая, надёжная и удобная международная доставка авто-, авиа- и морским транспортом в Европу и по всему миру. От одной посылки до коммерческих грузов — работаем для вас уже 20 лет.",
+        "Быстрая, надёжная и удобная международная доставка авто-, авиа- и морским транспортом в Европу и по всему миру. От одной посылки до коммерческих грузов — работаем для вас с 1999 года.",
       whatsappCta: "Узнать цену в WhatsApp",
       callCtaPrefix: "Позвонить:",
       trustBadges: [
@@ -477,7 +477,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       eyebrow: "Наши услуги",
       heading: "Чёткие решения для любых международных маршрутов",
       subtitle:
-        "Мы занимаемся международными перевозками уже 20 лет. Бережно доставляем всё — от документов до коммерческих партий.",
+        "Мы занимаемся международными перевозками с 1999 года. Бережно доставляем всё — от документов до коммерческих партий.",
       askPrice: "Узнать цену в WhatsApp",
       items: [
         {
@@ -513,7 +513,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       eyebrow: "Как это работает",
       heading: "Отправка за 3 простых шага",
       subtitle:
-        "Никакой лишней бюрократии. Просто свяжитесь с нами — остальное мы возьмём на себя благодаря 20-летнему опыту.",
+        "Никакой лишней бюрократии. Просто свяжитесь с нами — остальное мы возьмём на себя благодаря нашему опыту с 1999 года.",
       steps: [
         {
           title: "1. Свяжитесь с нами",
@@ -531,7 +531,7 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
             "Примем груз и без проблем доставим его получателю точно в срок.",
         },
       ],
-      assuranceStrong: "20 лет в этом деле:",
+      assuranceStrong: "Работаем с 1999 года:",
       assuranceBody:
         "Доставляем международные грузы в обещанный срок, и вы всегда на связи напрямую с нами.",
       assuranceCta: "Рассчитать стоимость →",
@@ -577,20 +577,20 @@ export const TRANSLATIONS: Record<Locale, Dictionary> = {
       directEyebrow: "Прямая связь",
       directHeading: "Позвоните нам — рассчитаем сразу",
       directSubtitle:
-        "Мы работаем в логистике уже 20 лет. Свяжитесь с нами напрямую по любым международным отправкам — сразу подскажем лучший маршрут и сроки.",
+        "Мы в логистике с 1999 года. Свяжитесь с нами напрямую по любым международным отправкам — сразу подскажем лучший маршрут и сроки.",
       phoneLabel: "Телефон и WhatsApp",
       callNowPrefix: "Позвонить:",
       whatsappWrite: "Написать в WhatsApp",
       addressesLabel: "Наши адреса",
       viewOnMap: "Открыть на карте",
       trustList: [
-        "20 лет опыта в международных перевозках",
+        "Опыт международных перевозок с 1999 года",
         "Отправка в Европу и по всему миру",
         "Быстрый расчёт — от одной посылки до коммерческих партий",
       ],
     },
     footer: {
-      tagline: "20 лет надёжных международных перевозок по всему миру.",
+      tagline: "Надёжные международные перевозки по всему миру с 1999 года.",
       whatsappLine: "Линия WhatsApp",
       bottomTagline: "Международные авто-, авиа- и морские перевозки",
     },
