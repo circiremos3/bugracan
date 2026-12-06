@@ -321,27 +321,39 @@ export function QuickQuoteSection() {
                 </a>
               </div>
 
-              {/* Office Address Block */}
+              {/* Office Addresses Block */}
               <div className="mt-5 rounded-xl border border-white/15 bg-white/5 p-4">
-                <div className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#FF787A]" />
-                  <div>
-                    <span className="block text-xs font-semibold uppercase tracking-wider text-slate-300">
-                      Adres
-                    </span>
-                    <p className="mt-1 text-sm leading-relaxed text-white">
-                      {CONTACT.address}
-                    </p>
-                    <a
-                      href={CONTACT.mapsHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-[#FF787A] transition-colors hover:text-white"
+                <span className="block text-xs font-semibold uppercase tracking-wider text-slate-300">
+                  Adreslerimiz
+                </span>
+                <div className="mt-3 divide-y divide-white/10">
+                  {CONTACT.addresses.map((office, index) => (
+                    <div
+                      key={office.label}
+                      className={`flex items-start gap-3 ${
+                        index > 0 ? "pt-3" : ""
+                      } ${index < CONTACT.addresses.length - 1 ? "pb-3" : ""}`}
                     >
-                      <span>Haritada Görüntüle</span>
-                      <ExternalLink className="h-3.5 w-3.5" />
-                    </a>
-                  </div>
+                      <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#FF787A]" />
+                      <div className="min-w-0">
+                        <p className="text-sm leading-relaxed text-white">
+                          <span className="font-bold text-[#FF787A]">
+                            {office.label}:
+                          </span>{" "}
+                          {office.fullAddress}
+                        </p>
+                        <a
+                          href={office.mapsHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-slate-300 transition-colors hover:text-white"
+                        >
+                          <span>Haritada Görüntüle</span>
+                          <ExternalLink className="h-3 w-3" />
+                        </a>
+                      </div>
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>

@@ -9,8 +9,8 @@ export function Footer() {
     <footer className="bg-[#131F52] text-white">
       <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pb-24 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-8 border-b border-white/15 pb-8 md:flex-row md:items-center">
-          {/* Logo, tagline & address */}
-          <div className="max-w-md">
+          {/* Logo, tagline & addresses */}
+          <div className="max-w-lg">
             <a
               href="#"
               aria-label="Zero Kargo Transport Logistics"
@@ -21,15 +21,25 @@ export function Footer() {
             <p className="mt-3 text-sm text-slate-300">
               20 yıldır dünya geneline güvenilir uluslararası taşımacılık.
             </p>
-            <a
-              href={CONTACT.mapsHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-2.5 inline-flex items-start gap-2 text-sm text-slate-300 transition-colors hover:text-white"
-            >
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#FF787A]" />
-              <span>{CONTACT.address}</span>
-            </a>
+            <div className="mt-3 space-y-2">
+              {CONTACT.addresses.map((office) => (
+                <a
+                  key={office.label}
+                  href={office.mapsHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-2 text-sm text-slate-300 transition-colors hover:text-white"
+                >
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#FF787A]" />
+                  <span>
+                    <strong className="font-semibold text-white">
+                      {office.label}:
+                    </strong>{" "}
+                    {office.fullAddress}
+                  </span>
+                </a>
+              ))}
+            </div>
           </div>
 
           {/* Direct Phone & WhatsApp Links */}

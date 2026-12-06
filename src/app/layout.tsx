@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     "deniz yolu taşımacılığı",
     "parsiyel taşımacılık",
     "Fatih kargo",
+    "Zeytinburnu kargo",
   ],
   icons: {
     icon: "/favicon.svg",
@@ -42,14 +43,24 @@ const businessSchema = {
   "@type": "LocalBusiness",
   name: `${CONTACT.brandName} ${CONTACT.brandSubtitle}`,
   telephone: "+905374222626",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Katip Kasım, Güvenlik Cd. No:1",
-    addressLocality: "Fatih",
-    addressRegion: "İstanbul",
-    postalCode: "34000",
-    addressCountry: "TR",
-  },
+  address: [
+    {
+      "@type": "PostalAddress",
+      streetAddress: "Katip Kasım, Güvenlik Cd. No:1",
+      addressLocality: "Fatih",
+      addressRegion: "İstanbul",
+      postalCode: "34000",
+      addressCountry: "TR",
+    },
+    {
+      "@type": "PostalAddress",
+      streetAddress: "Gökalp, 46. Sk. No:65",
+      addressLocality: "Zeytinburnu",
+      addressRegion: "İstanbul",
+      postalCode: "34020",
+      addressCountry: "TR",
+    },
+  ],
   description:
     "20 yıllık tecrübe ile dünyanın her noktasına kara, hava ve deniz yoluyla yurt dışı kargo ve uluslararası taşımacılık.",
   areaServed: "Worldwide",
