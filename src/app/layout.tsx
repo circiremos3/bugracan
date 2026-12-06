@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { CONTACT } from "@/lib/contact";
+import { ACTIVE_MEDIA } from "@/lib/media";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zerokargo.com"),
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
       "1999'dan beri dünyanın dört bir yanına kara, hava ve deniz yoluyla güvenli uluslararası taşımacılık. Tel & WhatsApp: +90 537 422 26 26",
     locale: "tr_TR",
     type: "website",
-    images: ["/images/hero-logistics.jpg"],
+    images: [ACTIVE_MEDIA.heroImage],
   },
 };
 
