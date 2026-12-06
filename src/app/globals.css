@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1B2A6B;
+  --color-navy-dark: #131F52;
+  --color-navy-deep: #0E173D;
+  --color-crimson: #D9383A;
+  --color-crimson-dark: #BC292B;
+  --color-surface: #F5F7FA;
+
+  --font-display: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-body);
+    color: #0F172A;
+    background-color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Crisp numeric alignment for phone numbers and step indices */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
